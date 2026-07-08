@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - EduHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4e54c8;
+            --primary-hover: #3b40a6;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4e54c8, #8f94fb);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 2rem 0;
+        }
+
+        .card-cadastro {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .btn-primary-custom {
+            background: var(--primary-color);
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary-custom:hover {
+            background: var(--primary-hover);
+            transform: translateY(-1px);
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #8f94fb;
+            box-shadow: 0 0 0 0.25rem rgba(143, 148, 251, 0.25);
+        }
+
+        .logo-hub {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 2rem;
+            text-decoration: none;
+        }
+
+        .logo-hub:hover {
+            color: var(--primary-hover);
+        }
+    </style>
+</head>
+<body class="d-flex align-items-center py-5">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6 col-xl-5">
+                
+                <div class="text-center mb-4">
+                    <a href="#" class="logo-hub d-inline-flex align-items-center justify-content-center mb-2">
+                        <i class="bi bi-mortarboard-fill me-2"></i> EduHub
+                    </a>
+                    <p class="text-muted">Crie sua conta para acessar o painel do estudante</p>
+                </div>
+
+                <div class="card card-cadastro bg-white p-4 p-sm-5">
+                    <h3 class="fw-bold text-dark mb-4 text-center">Criar Conta</h3>
+                    
+                    <form id="form">
+                        <div class="mb-3">
+                            <label for="username" class="form-label text-muted small fw-semibold">Nome de Usuário</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light text-muted border-end-0"><i class="bi bi-person"></i></span>
+                                <input name="userName" type="text" class="form-control bg-light border-start-0" id="username" placeholder="ex: joao_silva" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label text-muted small fw-semibold">E-mail Estudantil</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light text-muted border-end-0"><i class="bi bi-envelope"></i></span>
+                                <input name="email" type="email" class="form-control bg-light border-start-0" id="email" placeholder="nome@escola.com" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password" class="form-label text-muted small fw-semibold">Senha</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light text-muted border-end-0"><i class="bi bi-lock"></i></span>
+                                <input name="password" type="password" class="form-control bg-light border-start-0" id="password" placeholder="No mínimo 8 caracteres" required>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-12 col-sm-7">
+                                <label for="curso" class="form-label text-muted small fw-semibold">Curso</label>
+                                <select name="curso" class="form-select bg-light" id="curso" required>
+                                    <option value="" disabled selected>Selecione...</option>
+                                    <option value="ads">Análise e Des. de Sistemas</option>
+                                    <option value="cc">Ciência da Computação</option>
+                                    <option value="dg">Design Gráfico</option>
+                                    <option value="eng">Engenharia de Software</option>
+                                </select>
+                            </div>
+                            
+                            <div class="col-12 col-sm-5">
+                                <label for="turma" class="form-label text-muted small fw-semibold">Turma</label>
+                                <select name="turma" class="form-select bg-light" id="turma" required>
+                                    <option value="" disabled selected>Selecione...</option>
+                                    <option value="1a">1º Semestre (A)</option>
+                                    <option value="1b">1º Semestre (B)</option>
+                                    <option value="2a">2º Semestre (A)</option>
+                                    <option value="3a">3º Semestre (A)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" class="form-check-input" id="termos" required>
+                            <label class="form-check-label text-muted small" for="termos">Eu aceito os <a href="#" class="text-decoration-none">Termos de Serviço</a> e a <a href="#" class="text-decoration-none">Política de Privacidade</a>.</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary-custom w-100 py-2.5 text-white fw-semibold rounded-3 mb-3">
+                            Concluir Cadastro
+                        </button>
+                    </form>
+
+                    <div class="text-center mt-2">
+                        <span class="text-muted small">Já tem uma conta? <a href="login.html" class="text-decoration-none fw-semibold">Faça login</a></span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="SingUp.js"></script>
+</body>
+</html>

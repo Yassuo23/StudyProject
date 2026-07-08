@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hub do Estudante</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --secondary-color: #f3f4f6;
+        }
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary-color) !important;
+        }
+        .sidebar {
+            background-color: white;
+            min-height: calc(100vi - 56px);
+            box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+        }
+        .nav-link.active {
+            background-color: rgba(79, 70, 229, 0.1);
+            color: var(--primary-color) !important;
+            border-radius: 8px;
+        }
+        .card-custom {
+            border: none;
+            border-radius: 12px;
+            transition: transform 0.2s;
+        }
+        .card-custom:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="bi bi-mortarboard-fill me-2 text-primary"></i> EduHub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-end" id="navbarNav">
+                <div class="ms-auto d-flex align-items-center">
+                    <span class="me-3 text-muted">Olá, João Silva</span>
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100" alt="Avatar" class="rounded-circle" width="40" height="40">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-md-3 col-lg-2 d-md-block sidebar collapse p-3">
+                <div class="position-sticky">
+                    <ul class="nav flex-column gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#"><i class="bi bi-house-door me-2"></i> Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#aulas"><i class="bi bi-calendar3 me-2"></i> Minhas Aulas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#entregas"><i class="bi bi-cloud-arrow-up me-2"></i> Entregar Matérias</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#"><i class="bi bi-journal-bookmark me-2"></i> Notas e Frequência</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+                
+                <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <h1 class="h2">Painel do Estudante</h1>
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="card card-custom shadow-sm p-3 bg-white">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <h6 class="text-muted mb-1">Aulas Hoje</h6>
+                                    <h3 class="mb-0">3</h3>
+                                </div>
+                                <div class="bg-primary bg-opacity-10 p-3 rounded-3 text-primary">
+                                    <i class="bi bi-book fs-4"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="card card-custom shadow-sm p-3 bg-white">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <h6 class="text-muted mb-1">Tarefas Pendentes</h6>
+                                    <h3 class="mb-0 text-danger">2</h3>
+                                </div>
+                                <div class="bg-danger bg-opacity-10 p-3 rounded-3 text-danger">
+                                    <i class="bi bi-exclamation-circle fs-4"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="card card-custom shadow-sm p-3 bg-white">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <h6 class="text-muted mb-1">Média Geral</h6>
+                                    <h3 class="mb-0">8.7</h3>
+                                </div>
+                                <div class="bg-success bg-opacity-10 p-3 rounded-3 text-success">
+                                    <i class="bi bi-trophy fs-4"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="card card-custom shadow-sm p-3 bg-white">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <h6 class="text-muted mb-1">Frequência</h6>
+                                    <h3 class="mb-0">94%</h3>
+                                </div>
+                                <div class="bg-info bg-opacity-10 p-3 rounded-3 text-info">
+                                    <i class="bi bi-person-check fs-4"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    
+                    <div id="aulas" class="col-12 col-lg-7">
+                        <div class="card card-custom shadow-sm p-4 bg-white h-100">
+                            <h5 class="card-title mb-4 fw-bold"><i class="bi bi-calendar-event me-2 text-primary"></i>Próximas Aulas</h5>
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Matéria</th>
+                                            <th>Horário</th>
+                                            <th>Professor</th>
+                                            <th>Ação</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><span class="fw-semibold">Cálculo I</span></td>
+                                            <td>08:00 - 09:40</td>
+                                            <td>Dr. Carlos Alencar</td>
+                                            <td><button class="btn btn-sm btn-outline-primary rounded-pill">Ver Link</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="fw-semibold">Estrutura de Dados</span></td>
+                                            <td>10:00 - 11:40</td>
+                                            <td>Msc. Ana Paula</td>
+                                            <td><button class="btn btn-sm btn-outline-primary rounded-pill">Ver Link</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="fw-semibold">Interface de Usuário (UI)</span></td>
+                                            <td>14:00 - 15:40</td>
+                                            <td>Prof. Roberto Sousa</td>
+                                            <td><span class="badge bg-secondary">Presencial (Sala 4)</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="entregas" class="col-12 col-lg-5">
+                        <div class="card card-custom shadow-sm p-4 bg-white h-100">
+                            <h5 class="card-title mb-4 fw-bold"><i class="bi bi-file-earmark-arrow-up me-2 text-primary"></i>Entregar Trabalho / Matéria</h5>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="materiaSelect" class="form-label text-muted small fw-semibold">Selecione a Disciplina</label>
+                                    <select class="form-select" id="materiaSelect" required>
+                                        <option value="" disabled selected>Escolha uma matéria...</option>
+                                        <option value="1">Cálculo I</option>
+                                        <option value="2">Estrutura de Dados</option>
+                                        <option value="3">Interface de Usuário (UI)</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label text-muted small fw-semibold">Título do Trabalho</label>
+                                    <input type="text" class="form-control" placeholder="Ex: Relatório de Prática 1" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label text-muted small fw-semibold">Upload do Arquivo</label>
+                                    <div class="input-group">
+                                        <input type="file" class="form-control" id="inputGroupFile" required>
+                                    </div>
+                                    <div class="form-text">Apenas arquivos PDF, ZIP ou DOCX de até 10MB.</div>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100 mt-2 py-2 fw-semibold">Enviar Entrega</button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
